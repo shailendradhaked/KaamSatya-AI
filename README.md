@@ -3,8 +3,7 @@
 **AI-Powered Civic Work Verification & Accountability System**  
 A student-developed civic-technology prototype by **UrbanFlow AI, Poornima University, Jaipur**.
 
-[Live prototype](https://kamasatya.site/) · [Private source repository](https://github.com/shailendradhaked/KaamSatya-AI-Source)
-
+[Live prototype](https://kamasatya.site/) 
 ## The idea
 
 KaamSatya AI explores how civic-work records, submitted evidence and review decisions can be organized in one traceable workflow. It is designed to support verification of reported civic-work completion—not to replace authorized human reviewers.
@@ -51,4 +50,4 @@ The exact availability of external AI services and individual checks depends on 
 ## Links
 
 - Live prototype: https://kamasatya.site/
-- Private source code: https://github.com/shailendradhaked/KaamSatya-AI-Source
+
